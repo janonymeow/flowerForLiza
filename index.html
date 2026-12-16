@@ -168,7 +168,7 @@ document.getElementById('re').addEventListener('click',()=>{start=0;idx=0;hearts
 
 const name='Liza';let idx=0;
 const say=document.getElementById('say');
-const lines=()=>[`Hey, ${name||'you'}.`,'I forgot the flowers, so I grew you a whole bouquet.','I’m sorry I was late. Forgive me?','Tap anywhere. I’ll send you hearts.'];
+const lines=()=>[`Hey, ${name||'you'}.`,'I forgot the flowers, so I grew you a whole bouquet.','sorry na late haha. Forgive me?','pindutin mo screen. I’ll send you hearts.'];
 function next(){say.classList.add('out');setTimeout(()=>{const l=lines();say.textContent=l[idx++%l.length];say.classList.remove('out')},RM?0:800)}
 setTimeout(next,500);setInterval(next,4200);
 </script>
